@@ -1,1 +1,1 @@
-Welcome to the board wiki!
+## [고민과 문제 해결과정](https://github.com/JinDDung2/board/wiki/%EA%B3%A0%EB%AF%BC%EA%B3%BC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
